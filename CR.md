@@ -1,0 +1,21 @@
+### How to Review
+
+- Make two passes over the PR if it's substantial.
+    - On the first pass, come to an understanding of the code change at a high level.
+    - On the second pass, pay more attention to semantic details.
+- BAZOWE PUNKTY SPRAWDZANE NA CR → sprawdźcie przed założeniem PR / sprawdźcie robiąc CR:
+    - the branch runs locally on your machine without crashing
+    - no errors are displayed on the browser console
+    - no errors are displayed in the server console
+    - the function name is consistent with the name of the javascript file
+    - objects and variables have semantic names
+    - eslint-prettier has been run on the edited files and
+    - eslint-disable is not at the beginning of the file (unless there is a valid reason to keep it there)
+    - all console.log() lines have been removed (unless used to display critical errors)
+    - if the code is too long, try splitting into smaller modules or export logic to services
+    - all unused imports and variables are removed
+    - components follow the order: imports, components name, variables, helper -----functions if necessary (maybe they can be moved outside), hooks, returned jsx
+    - PropTypes i zaznaczać (zgodnie z potrzebą) które zmienne są wymagane
+    - dla tworzonego komponentu zakładamy oddzielny folder wewnątrz jednego z folderów należących do Atomic Design, tworzymy oddzielny plik z komponentem, oddzielny ze stylami, oddzielny z testami
+    - przy PR oprócz tytułu dodawać opis wprowadzonych zmian, stworzonych elementów, w przypadku elementów UI dobrze wrzucać obrazki jak u Was dany element wygląda
+    - PR jest przypisane do konkretnej osby → gdy tworzycie PR dodawajcie siebie /twórcę do Assignees na GH (to nie jest konieczne, ale było by miło gdybyście pamiętali)
