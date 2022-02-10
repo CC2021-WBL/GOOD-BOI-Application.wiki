@@ -12,7 +12,6 @@
         - UI - jak najkrótsza nazwa stworzonego komponentu, która jednoznacznie mówi czym ten komponent jest
         - np. #001/UI/blue-button , #001/UI/register-form
     - Logic:
-        - *tutaj jeszcze pomyślę w trakcie nauki backend*
         - podsumowanie dodawanej funkcjonalności / klasy / zakresu
         - np #001/logic/get-competitor-data, #001/logic/data-operations-in-organizer-role
 
