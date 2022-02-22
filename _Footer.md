@@ -1,0 +1,2 @@
+Jeżeli chcesz zaktualizować front na vercelu to pamiętaj przed pushnięciem swojego commita o uruchomieniu w głównym folderze komendy: `npm run build`.
+W folderze `client/build` zbuduje się strona i stamtąd vercel sobie pobiera front.
